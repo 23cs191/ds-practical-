@@ -1,0 +1,6 @@
+- [ ] Change dataset path to 'House Price Prediction Dataset.csv'
+- [ ] Add Random Forest model training and evaluation
+- [ ] Add XGBoost model training and evaluation
+- [ ] Add model comparison section
+- [ ] Add feature importance visualization for best model
+- [ ] Update summary with new findings
